@@ -19,5 +19,7 @@
 * 反复吃透自己的模块
 * 调试调研相关的业内先进的功能和效果
 
+[公众号原文](https://mp.weixin.qq.com/s/4zje_KpmWROhxqYaIjHuHQ)
+
 ### 模块列表和责任编辑
 
