@@ -8,14 +8,14 @@
 
 每个月4000个JZT。
 
-提交过一次commit，并且接受我们的规则，参加简单培训，就能加入答疑工作。
+提交过一次commit，并且接受我们的规则，参加[简单的培训](https://github.com/Jzvd/JiaoZiVideoPlayer/wiki/%E5%8F%82%E4%B8%8E%E9%A5%BA%E5%AD%90%E5%BF%85%E9%A1%BB%E7%9F%A5%E9%81%93%E7%9A%84%E5%86%85%E5%AE%B9)，就能加入答疑工作。
 
 ### 加入饺子开发者
 工作内容：参与饺子视频播放器的开发计划。每周至少一次commit，每周至少一次群内解答问题，每周沟通开发内容和开发计划。
 
 每个月5000个JZT，commit另算。
 
-提交过一次重点commit，并且接受我们的规则，参加简单培训，就能加入饺子开发者。
+提交过一次重点commit，并且接受我们的规则，参加[简单的培训](https://github.com/Jzvd/JiaoZiVideoPlayer/wiki/%E5%8F%82%E4%B8%8E%E9%A5%BA%E5%AD%90%E5%BF%85%E9%A1%BB%E7%9F%A5%E9%81%93%E7%9A%84%E5%86%85%E5%AE%B9)，就能加入饺子开发者。
 
 ### 如何加入饺子核心群
 1.提交一个commit即可成加入到管理员群
